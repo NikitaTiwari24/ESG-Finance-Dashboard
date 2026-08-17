@@ -16,7 +16,7 @@ Is there a relationship between ESG performance and financial performance?
 Which companies/industries demonstrate strong financial and ESG performance?
 Which industries may require greater focus on sustainability?
 
-Solution:
+# Solution:
 
 I developed an interactive Power BI Business Intelligence dashboard that combines financial, ESG, environmental, and regional information into a single reporting solution.
 
