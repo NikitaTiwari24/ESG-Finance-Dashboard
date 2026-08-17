@@ -2,7 +2,7 @@
 
 This project analyzes the financial and sustainability performance of companies using Power BI. The objective is to combine financial and ESG metrics into an interactive dashboard that helps investors and business decision-makers compare companies, industries, and regions.
 
-Business Problem
+# Business Problem
 
 Investors and business leaders often need to evaluate companies using both financial performance and sustainability performance. Looking at these metrics separately makes it difficult to identify companies that are financially strong while also maintaining good ESG performance.
 
